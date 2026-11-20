@@ -27,8 +27,10 @@ The project is written in C using bare-metal programming. It includes startup co
 
 1. Get a copy of the project
 
-`git clone https://github.com/iraramyan/stm32f411-mini-projects.git
-cd stm32f411-mini-projects/uart-terminal-led-controller`
+```bash
+git clone https://github.com/iraramyan/stm32f411-mini-projects.git
+cd stm32f411-mini-projects/uart-terminal-led-controller
+```
 
 2. Build the circuit
 
@@ -50,13 +52,18 @@ Make sure the LED has the correct polarity.
 3. Build and flash the program
 
   In the project directory, run:
-  `make`
+  ```bash
+  make
+  ```
 
   Start the OpenOCD server:
-  `openocd -f interface/stlink.cfg -f target/stm32f4x.cfg`
+  ```bash
+  openocd -f interface/stlink.cfg -f target/stm32f4x.cfg```
   
   In another terminal, connect GDB
-  `arm-none-eabi-gdb firmware.elf`
+  ```bash
+  arm-none-eabi-gdb firmware.elf
+  ```
   
   Flash the firmware in GDB
   ```bash
@@ -67,11 +74,15 @@ Make sure the LED has the correct polarity.
   ```
 
 4. Plug the UART to USB adapter into the computer and find its name
-   `ls /dev/ttyUSB*`
+   ```bash
+   ls /dev/ttyUSB*
+   ```
 
    You should see something like `/dev/ttyUSB0`.
 
-5. Start a picocom session, replacing the device name with yours
-   `sudo picocom -b 5000 /dev/ttyUSB0`
+6. Start a picocom session, replacing the device name with yours
+   ```bash
+   sudo picocom -b 5000 /dev/ttyUSB0
+   ```
 
 Done, now you can play with the LED using your computer!
