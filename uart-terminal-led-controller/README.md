@@ -2,6 +2,6 @@
 
 This mini project uses UART communication protocol to control an LED through terminal.
 
-![demo](./demo.gif)
+![demo](./assets/demo.gif)
 
-![circuit](./circuit.jpg)
+![circuit](./assets/circuit.jpg)
