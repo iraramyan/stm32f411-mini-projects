@@ -8,3 +8,4 @@ This repository may also serve as a learning resource for others interested in b
 ## Contents:
 
 [Project 1 - UART Terminal LED Controller](./uart-terminal-led-controller)
+[Project 2 - Musical Passive Buzzer](./musical-buzzer)
