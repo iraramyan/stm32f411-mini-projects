@@ -2,8 +2,6 @@
 
 A bare-metal musical buzzer for the STM32F411 Black Pill. It plays a melody on a passive buzzer using PWM, while three LEDs light up in rotation, one per note.
 
-<img src="./demo.png" width="350">
-
 ## How it works
 
 - **Sound:** TIM2 channel 1 generates a 50% duty-cycle PWM on **PA0** (alternate function 1). For each note, the auto-reload register (ARR) is set so the PWM frequency matches the note's pitch.
